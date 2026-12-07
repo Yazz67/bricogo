@@ -1,0 +1,63 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+.ps { position:absolute; left:0; right:0; top:900px; display:flex; justify-content:center; gap:50px; }
+.pk { width:220px; height:220px; border-radius:50px; background:#2563EB; color:#fff; font-weight:800; font-size:140px; display:flex; align-items:center; justify-content:center; position:relative; }
+.full { position:absolute; left:-20px; right:-20px; top:160px; background:#EF4444; color:#fff; font-weight:800; font-size:34px; text-align:center; padding:10px 0; border-radius:14px; transform:rotate(-6deg); }
+.map { position:absolute; inset:0; background:#E8ECEF;
+  background-image: linear-gradient(90deg, transparent 47%, #fff 47%, #fff 53%, transparent 53%), linear-gradient(0deg, transparent 47%, #fff 47%, #fff 53%, transparent 53%), linear-gradient(35deg, transparent 48%, #F6E7B0 48%, #F6E7B0 52%, transparent 52%);
+  background-size: 260px 260px, 300px 300px, 700px 700px; }
+.river { position:absolute; left:-50px; right:-50px; top:520px; height:70px; background:#BFDDF5; transform:rotate(-14deg); }
+.card { position:absolute; left:24px; right:24px; bottom:24px; border-radius:44px; background:#fff; padding:34px 36px; box-shadow:0 -10px 40px rgba(0,0,0,.12); }
+.card .n { font-weight:800; font-size:44px; }
+.card .f { font-weight:800; font-size:64px; color:#16C172; margin-top:10px; }
+.card .m { font-weight:500; font-size:28px; color:#8A94A3; margin-top:8px; }
+.feat { position:absolute; left:150px; right:100px; font-weight:700; font-size:64px; display:flex; align-items:center; gap:30px; }
+.feat i { width:60px; height:60px; border-radius:30px; background:#16C172; color:#fff; font-style:normal; font-size:40px; display:flex; align-items:center; justify-content:center; flex:none; }
+.yn { position:absolute; left:0; right:0; display:flex; justify-content:center; gap:40px; }
+.yn div { width:330px; padding:40px 0; border-radius:50px; text-align:center; font-weight:800; font-size:72px; color:#fff; }
+</style></head><body>
+<!-- A (0 – 3,6 s) -->
+<section class="scene dark" style="animation: show 3.7s linear 0s both">
+  <div class="title" style="top:330px"><span class="pop" style="display:inline-block;animation-delay:.1s">POV&nbsp;:</span> <span class="pop" style="display:inline-block;animation-delay:.35s">samedi, 15 h,</span><br><span class="pop" style="display:inline-block;animation-delay:.7s">centre-ville.</span></div>
+  <div class="ps">
+    <div class="pk pop" style="animation-delay:1.2s">P<div class="full pop" style="animation-delay:1.5s">COMPLET</div></div>
+    <div class="pk pop" style="animation-delay:1.7s">P<div class="full pop" style="animation-delay:2.0s">COMPLET</div></div>
+    <div class="pk pop" style="animation-delay:2.2s">P<div class="full pop" style="animation-delay:2.5s">COMPLET</div></div>
+  </div>
+  <div class="slogan pop" style="top:1250px;color:#C9D1DC;animation-delay:2.7s">3ᵉ tour du quartier…</div>
+</section>
+<!-- B : l'appli (3,6 – 8,6 s) -->
+<section class="scene light" style="animation: show 5.1s linear 3.6s both">
+  <div class="title small" style="top:120px"><span class="pop" style="display:inline-block;animation-delay:3.7s">Avec Plazy,</span><br><span class="pop green" style="display:inline-block;animation-delay:4s">tu le savais avant de partir.</span></div>
+  <div class="phone pop" style="top:420px;height:1080px;animation-delay:4.3s"><div class="notch"></div>
+    <div class="map"><div class="river"></div>
+      <div class="marker pop" style="left:90px;top:200px;animation-delay:4.8s"><b style="background:#EF4444">P <span>0</span></b><i style="border-top:16px solid #EF4444"></i></div>
+      <div class="marker pop" style="left:380px;top:300px;animation-delay:5.0s"><b style="background:#EF4444">P <span>3</span></b><i style="border-top:16px solid #EF4444"></i></div>
+      <div class="marker pop" style="left:150px;top:420px;animation-delay:5.2s"><b style="background:#F59E0B">P <span>9</span></b><i style="border-top:16px solid #F59E0B"></i></div>
+      <div class="marker pop" style="left:330px;top:620px;animation-delay:5.5s"><b style="background:#16C172;font-size:42px">P <span>312</span></b><i style="border-top:16px solid #16C172"></i></div>
+      <div class="card" style="animation: slideup .6s cubic-bezier(.2,.9,.3,1.1) 6s both">
+        <div class="n">Parking Gare</div>
+        <div class="f">312 places libres</div>
+        <div class="m">En direct · 2 h : 4,00 €</div>
+      </div>
+    </div>
+  </div>
+  <div class="ex fade" style="position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:1530px;padding:10px 26px;border-radius:30px;background:#E5E7EB;color:#4B5563;font-weight:700;font-size:30px;animation-delay:6.4s">Exemple d'écran</div>
+</section>
+<!-- C : ce que montre Plazy (8,6 – 11 s) -->
+<section class="scene light" style="animation: show 2.5s linear 8.6s both">
+  <div class="title small pop" style="top:330px;animation-delay:8.7s">Plazy te montre&nbsp;:</div>
+  <div class="feat pop" style="top:560px;animation-delay:8.9s"><i>✓</i>Places libres en direct</div>
+  <div class="feat pop" style="top:700px;animation-delay:9.2s"><i>✓</i>Prix selon ta durée</div>
+  <div class="feat pop" style="top:840px;animation-delay:9.5s"><i>✓</i>Horaires</div>
+  <div class="feat pop" style="top:980px;animation-delay:9.8s"><i>✓</i>Hauteur maximale</div>
+  <div class="note fade" style="top:1130px;animation-delay:10s">Places en direct pour les parkings qui les transmettent</div>
+</section>
+<!-- D : question + fin (11 – 14,5 s) -->
+<section class="scene light" style="animation: fadein .3s linear 11s both">
+  <div class="pop" style="animation-delay:11.1s"><svg class="logo" style="top:260px;width:180px;left:450px" viewBox="0 0 100 118"><path d="M50 4C27.4 4 10 21.4 10 43c0 29 40 71 40 71s40-42 40-71C90 21.4 72.6 4 50 4Z" fill="#16C172"/><path fill-rule="evenodd" d="M37.5 22h16a14 14 0 0 1 0 28h-6v14H37.5V22Zm10 9v10h6a5 5 0 0 0 0-10h-6Z" fill="#fff"/></svg></div>
+  <div class="title pop" style="top:560px;animation-delay:11.3s">Tu l'utiliserais&nbsp;?</div>
+  <div class="yn" style="top:780px"><div class="pop" style="background:#16C172;animation-delay:11.7s">OUI</div><div class="pop" style="background:#0B1220;animation-delay:11.9s">NON</div></div>
+  <div class="slogan pop" style="top:1020px;animation-delay:12.3s">Réponds en commentaire 👇</div>
+  <div class="soon pop" style="top:1160px;animation-delay:12.6s">Plazy · Bientôt à Strasbourg</div>
+</section>
+</body></html>

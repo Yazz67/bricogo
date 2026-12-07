@@ -1,0 +1,41 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F3F5F4; }
+body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; color: #0B1220; }
+.scene { position: absolute; inset: 0; opacity: 0; overflow: hidden; }
+.dark { background: #0A0F18; color: #fff; }
+.light { background: #F3F5F4; }
+.green { color: #16C172; } .red { color: #EF4444; } .orange { color: #F59E0B; }
+.title { position: absolute; left: 70px; right: 70px; top: 230px; text-align: center; font-weight: 800; font-size: 92px; line-height: 1.1; letter-spacing: -2px; }
+.title.small { font-size: 80px; }
+.note { position: absolute; left: 0; right: 0; text-align: center; font-weight: 500; font-size: 36px; color: #8A94A3; }
+.pop { opacity: 0; transform: translateY(36px) scale(.96); animation: pop .5s cubic-bezier(.2,.9,.3,1.25) forwards; }
+.fade { opacity: 0; animation: fadein .35s linear forwards; }
+@keyframes pop { to { opacity: 1; transform: none; } }
+@keyframes fadein { to { opacity: 1; } }
+@keyframes fadeout { to { opacity: 0; } }
+@keyframes show { 0% {opacity:0} 4% {opacity:1} 96% {opacity:1} 100% {opacity:0} }
+@keyframes slideup { from { transform: translateY(1400px); } to { transform: none; } }
+@keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+/* Lignes de parking (style carte) */
+.row { position: absolute; left: 80px; right: 80px; height: 170px; border-radius: 40px; background: #fff; display: flex; align-items: center; gap: 30px; padding: 0 44px;
+  box-shadow: 0 14px 40px rgba(11,18,32,.08); }
+.row .p { width: 84px; height: 84px; border-radius: 22px; background: #2563EB; color: #fff; font-weight: 800; font-size: 54px; display: flex; align-items: center; justify-content: center; flex: none; }
+.row .name { font-weight: 700; font-size: 42px; line-height: 1.1; }
+.row .meta { font-weight: 500; font-size: 30px; color: #8A94A3; margin-top: 8px; }
+.row .price { margin-left: auto; font-weight: 800; font-size: 56px; }
+/* Fin */
+.logo { position: absolute; left: 420px; width: 240px; }
+.brand { position: absolute; left: 0; right: 0; text-align: center; font-weight: 800; font-size: 190px; letter-spacing: -6px; }
+.slogan { position: absolute; left: 0; right: 0; text-align: center; font-weight: 600; font-size: 50px; color: #3B4556; }
+.soon { position: absolute; left: 0; right: 0; margin: 0 auto; width: fit-content; padding: 18px 40px; border-radius: 50px; background: #16C172; color: #fff; font-weight: 700; font-size: 40px; }
+.cta { position: absolute; left: 110px; right: 110px; border-radius: 44px; background: #0B1220; color: #fff; text-align: center; padding: 40px 30px; }
+.cta b { display: block; font-weight: 800; font-size: 50px; }
+.cta span { display: block; font-weight: 500; font-size: 34px; color: #C9D1DC; margin-top: 10px; }
+/* Téléphone */
+.phone { position: absolute; left: 190px; width: 700px; height: 1180px; border-radius: 96px; border: 18px solid #0B1220; background: #EEF1F4; overflow: hidden;
+  box-shadow: 0 40px 100px rgba(11,18,32,.25); }
+.phone .notch { position: absolute; left: 50%; top: 22px; width: 190px; height: 50px; margin-left: -95px; border-radius: 30px; background: #0B1220; z-index: 5; }
+.marker { position: absolute; display: flex; flex-direction: column; align-items: center; }
+.marker b { display: flex; gap: 8px; align-items: center; padding: 10px 20px; border-radius: 30px; color: #fff; font-weight: 800; font-size: 34px; border: 4px solid #fff; box-shadow: 0 8px 20px rgba(0,0,0,.18); }
+.marker b span { opacity: .8; }
+.marker i { width: 0; height: 0; border-left: 14px solid transparent; border-right: 14px solid transparent; margin-top: -2px; }

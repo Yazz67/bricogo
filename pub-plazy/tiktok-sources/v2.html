@@ -1,0 +1,53 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+.lock { background: linear-gradient(180deg,#1E3A5F,#0B1220); }
+.time { position:absolute; left:0; right:0; top:150px; text-align:center; color:#fff; font-weight:300; font-size:150px; letter-spacing:-4px; }
+.date { position:absolute; left:0; right:0; top:110px; text-align:center; color:#C9D1DC; font-weight:600; font-size:30px; }
+.notif { position:absolute; left:24px; right:24px; top:400px; border-radius:40px; background:rgba(255,255,255,.92); padding:26px 28px; display:flex; gap:20px; }
+.notif .ic { width:70px; height:70px; border-radius:18px; background:#16C172; flex:none; display:flex; align-items:center; justify-content:center; }
+.notif .h { display:flex; justify-content:space-between; font-size:28px; color:#5B6574; font-weight:600; }
+.notif .t { font-weight:700; font-size:38px; margin-top:4px; }
+.notif .b { font-weight:500; font-size:35px; line-height:1.3; margin-top:4px; color:#1F2937; }
+.ex { position:absolute; left:0; right:0; margin:0 auto; width:fit-content; padding:10px 26px; border-radius:30px; background:#E5E7EB; color:#4B5563; font-weight:700; font-size:30px; }
+@keyframes slidein { from { transform: translateY(-260px); opacity:0 } to { transform:none; opacity:1 } }
+.chips { position:absolute; left:0; right:0; display:flex; justify-content:center; gap:24px; }
+.chip { padding:22px 44px; border-radius:50px; background:#fff; font-weight:700; font-size:46px; box-shadow:0 10px 30px rgba(11,18,32,.08); }
+.chip.on { background:#16C172; color:#fff; }
+.btn { position:absolute; left:160px; right:160px; padding:34px; border-radius:50px; background:#D1F5E3; color:#0E8A50; text-align:center; font-weight:700; font-size:46px; }
+</style></head><body>
+<!-- A (0 – 3,3 s) -->
+<section class="scene dark" style="animation: show 3.4s linear 0s both">
+  <div class="title q" style="top:520px;font-size:100px"><span class="pop" style="display:inline-block;animation-delay:.1s">Et si ton parking</span><br><span class="pop red" style="display:inline-block;animation-delay:.5s">se remplit</span><br><span class="pop" style="display:inline-block;animation-delay:.9s">pendant que</span><br><span class="pop" style="display:inline-block;animation-delay:1.2s">tu roules&nbsp;?</span></div>
+</section>
+<!-- B : la notification (3,3 – 9 s) -->
+<section class="scene light" style="animation: show 5.8s linear 3.3s both">
+  <div class="title small pop" style="top:140px;animation-delay:3.4s">Plazy te prévient.</div>
+  <div class="phone pop" style="top:330px;animation-delay:3.6s"><div class="notch"></div>
+    <div class="lock" style="position:absolute;inset:0">
+      <div class="date">samedi 13 décembre</div><div class="time">15:02</div>
+      <div class="notif" style="animation: slidein .5s cubic-bezier(.2,.9,.3,1.2) 4.3s both">
+        <div class="ic"><svg width="44" viewBox="0 0 100 118"><path d="M50 4C27.4 4 10 21.4 10 43c0 29 40 71 40 71s40-42 40-71C90 21.4 72.6 4 50 4Z" fill="#fff"/><path fill-rule="evenodd" d="M37.5 22h16a14 14 0 0 1 0 28h-6v14H37.5V22Zm10 9v10h6a5 5 0 0 0 0-10h-6Z" fill="#16C172"/></svg></div>
+        <div style="flex:1"><div class="h"><span>PLAZY</span><span>maintenant</span></div>
+          <div class="t">Parking Centre se remplit</div>
+          <div class="b">Plus que 12 places libres. <b style="color:#0E8A50">Plan B : Parking Gare (312 places libres, à 450 m).</b></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="ex fade" style="top:1540px;animation-delay:4.9s">Exemple de notification</div>
+</section>
+<!-- C : le Plan B (9 – 11,4 s) -->
+<section class="scene light" style="animation: show 2.5s linear 9s both">
+  <div class="title small" style="top:420px"><span class="pop" style="display:inline-block;animation-delay:9.1s">Avec un</span> <span class="pop green" style="display:inline-block;animation-delay:9.3s">Plan B</span><br><span class="pop" style="display:inline-block;animation-delay:9.6s">juste à côté.</span></div>
+  <div class="slogan pop" style="top:760px;animation-delay:10s">Tu choisis ton seuil :</div>
+  <div class="chips pop" style="top:870px;animation-delay:10.2s"><div class="chip">10</div><div class="chip on">20</div><div class="chip">50</div></div>
+  <div class="note pop" style="top:1010px;animation-delay:10.2s">places libres</div>
+  <div class="btn pop" style="top:1120px;animation-delay:10.5s">Activer l'alerte</div>
+</section>
+<!-- D : fin (11,4 – 14,5 s) -->
+<section class="scene light" style="animation: fadein .3s linear 11.4s both">
+  <div class="pop" style="animation-delay:11.5s"><svg class="logo" style="top:300px" viewBox="0 0 100 118"><path d="M50 4C27.4 4 10 21.4 10 43c0 29 40 71 40 71s40-42 40-71C90 21.4 72.6 4 50 4Z" fill="#16C172"/><path fill-rule="evenodd" d="M37.5 22h16a14 14 0 0 1 0 28h-6v14H37.5V22Zm10 9v10h6a5 5 0 0 0 0-10h-6Z" fill="#fff"/></svg></div>
+  <div class="brand pop" style="top:580px;animation-delay:11.7s">Plazy</div>
+  <div class="slogan pop" style="top:820px;animation-delay:11.9s">Le Waze des parkings</div>
+  <div class="soon pop" style="top:930px;animation-delay:12.1s">Bientôt à Strasbourg</div>
+  <div class="cta pop" style="top:1180px;animation-delay:12.5s"><b>Abonne-toi</b><span>pour suivre le lancement</span></div>
+</section>
+</body></html>
